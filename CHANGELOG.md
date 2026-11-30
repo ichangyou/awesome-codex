@@ -6,6 +6,16 @@ Format: additions grouped by section, then removals/fixes, then one line on what
 
 ---
 
+## 2026-W49 (2026-11-30)
+
+### Added
+
+- **Skills** — UI UX Pro Max for searching UI patterns and getting layout, palette, and typography suggestions from a project brief.
+
+### Notes
+
+- Verified the upstream Codex installation instructions and ran the bundled Python search from this Codex session for a searchable developer resource directory. It returned a documentation layout, a palette, and typography suggestions. The installed-skill discovery flow was not tested.
+
 ## 2026-W45 (2026-11-07)
 
 ### Added
