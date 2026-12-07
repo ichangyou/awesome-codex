@@ -118,7 +118,7 @@
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) — 官方参考实现。
 - [Sentry MCP](https://mcp.sentry.dev/) — 通过 OAuth 将 Codex 接入 Sentry，用于搜索线上错误、查看事件和分析性能。 `(Paid)`
 - [grab/cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) — 让 Codex 读写 Figma。
-- [Kite](https://kite.new) — 共享设计画布的托管 MCP 服务器，Codex 可以在团队同时编辑的文件里创建和修改画框、文本、组件和自动布局。 `(Paid)`
+- [Kite](https://kite.new/docs/mcp) — 共享设计画布的托管 MCP 服务器，Codex 可以在团队同时编辑的文件里创建和修改画框、文本、组件和自动布局。 `(Paid)`
 - [CodeBendKit/codeseek](https://github.com/CodeBendKit/codeseek) — Rust 写的代码情报 CLI，为 agent 构建调用图和语义检索。
 - [morluto/rea](https://github.com/morluto/rea) — 让 Codex 逆向分析应用行为和原生二进制的 MCP 服务，安装时会一并写入配套的工作流说明。
 - [PleasePrompto/notebooklm-mcp](https://github.com/PleasePrompto/notebooklm-mcp) — 让 Codex 通过 NotebookLM 查文档。
