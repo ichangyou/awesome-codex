@@ -6,6 +6,17 @@ Format: additions grouped by section, then removals/fixes, then one line on what
 
 ---
 
+## 2026-W50 (2026-12-07)
+
+### Added
+
+- **Multi-Agent & Orchestration** — Antumi, a desktop workbench that runs an already signed-in Codex CLI in its own Git worktree per task, and delegates to another agent or switches accounts when quota runs out.
+
+### Notes
+
+- Verified `https://github.com/flyhero/antumi` returns 200. Apache-2.0. Pushed 2026-12-07. The repo has a Codex adapter, account switching, and usage code under `packages/core/src/agents/codex/`. The English README lists Codex permission modes, plan approval, read-only delegation, scheduling, and account switching, and says each task starts in its own worktree.
+- The 2026-11-30 inbox screen still wanted a usage record. This entry was added on request. No Antumi session was run during this sync.
+
 ## 2026-W49 (2026-11-30)
 
 ### Added

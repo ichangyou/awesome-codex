@@ -159,6 +159,7 @@
 - [长时间运行的工作](https://learn.chatgpt.com/docs/long-running-work) — 用清晰的结果和完成标准让多步骤工作保持聚焦。 `(Official)`
 - [wshobson/agents](https://github.com/wshobson/agents) — 跨 harness 的 agent 插件市场，覆盖 Codex CLI、Claude Code、Cursor 等。
 - [AgentWrapper/agent-orchestrator](https://github.com/AgentWrapper/agent-orchestrator) — 管理 agent 集群的 Agent IDE。
+- [Antumi](https://github.com/flyhero/antumi) — 桌面工作台，直接调用你已经登录的 Codex CLI，每个任务放进独立 Git worktree，额度用完时可以委派给别的 Agent 或切换账号继续。
 - [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) — 为长时间复杂任务设计的 harness（`omo` / `lazycodex`）。
 - [ruvnet/ruflo](https://github.com/ruvnet/ruflo) — 多 agent 集群协调的 meta-harness。
 - [YYLO](https://github.com/yylo-dev/yylo) — 面向编码 agent 的命令行编排器：每个任务在独立 Git worktree 中运行，带类型化校验和风险分级的合并队列，Codex 是其内置 subagent 运行时之一。
