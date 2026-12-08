@@ -120,6 +120,7 @@
 - [grab/cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) — Read and write Figma from Codex.
 - [Kite](https://kite.new/docs/mcp) — Hosted MCP server for a shared design canvas, so Codex can create and edit frames, text, components and auto layout in a file your team also edits. `(Paid)`
 - [CodeBendKit/codeseek](https://github.com/CodeBendKit/codeseek) — Rust code-intelligence CLI that builds call graphs and semantic search for coding agents.
+- [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) — Hosted keyless docs MCP (`https://imbawallet.com/mcp/docs`) and Ed25519 prepaid spend MCP (zero crypto-withdrawal endpoints) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards.
 - [morluto/rea](https://github.com/morluto/rea) — MCP server that lets Codex reverse engineer app behavior and native binaries, and installs matching workflow instructions during setup.
 - [PleasePrompto/notebooklm-mcp](https://github.com/PleasePrompto/notebooklm-mcp) — Lets Codex research documentation through NotebookLM.
 - [rebel0789/codexpro](https://github.com/rebel0789/codexpro) — Uses ChatGPT Developer Mode as a local coding agent for your repo over MCP.
