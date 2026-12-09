@@ -185,6 +185,7 @@
 - [nexu-io/open-design](https://github.com/nexu-io/open-design) — Local-first desktop app that gives a coding agent a design surface to work against.
 - [google-labs-code/design.md](https://github.com/google-labs-code/design.md) — `DESIGN.md` spec: describes a visual identity to coding agents, the way AGENTS.md describes a codebase.
 - [check-docs](https://github.com/ipaulsmith/check-docs) — Pre-commit check for broken paths in AGENTS.md, CLAUDE.md, and their imported files.
+- [emptygpt/agents-md-chain](https://github.com/emptygpt/agents-md-chain) — Read-only Python CLI that shows Codex's AGENTS.md load order, which files are shadowed, blank or truncated, and the remaining project byte budget; zero dependencies, MIT licensed.
 - [LCU](https://github.com/amontlabs/lcu) — Exposes the installed ChatGPT desktop app's computer-use runtime to Codex CLI, Claude Code, and Pi on Apple Silicon macOS and supported X11 Linux systems, with per-app approvals.
 
 ## Chinese Resources
