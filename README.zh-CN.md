@@ -185,6 +185,7 @@
 - [nexu-io/open-design](https://github.com/nexu-io/open-design) — 本地优先的桌面应用，给编码 agent 一个可对照的设计面。
 - [google-labs-code/design.md](https://github.com/google-labs-code/design.md) — `DESIGN.md` 规范：像 AGENTS.md 描述代码库那样，向 agent 描述视觉规范。
 - [check-docs](https://github.com/ipaulsmith/check-docs) — 提交前检查 AGENTS.md、CLAUDE.md 及其导入文件中的失效路径。
+- [emptygpt/agents-md-chain](https://github.com/emptygpt/agents-md-chain) — 只读 Python CLI，显示 Codex 的 AGENTS.md 加载顺序、被遮蔽／留空／截断的文件，以及项目剩余字节预算；零依赖，MIT 许可。
 - [LCU](https://github.com/amontlabs/lcu) — 将已安装的 ChatGPT 桌面应用的 Computer Use 运行时接入 Codex CLI、Claude Code 和 Pi，支持 Apple Silicon macOS 与指定的 X11 Linux 系统，并保留逐应用授权。
 
 ## 中文资源
