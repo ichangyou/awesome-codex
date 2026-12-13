@@ -124,6 +124,7 @@
 - [PleasePrompto/notebooklm-mcp](https://github.com/PleasePrompto/notebooklm-mcp) — 让 Codex 通过 NotebookLM 查文档。
 - [rebel0789/codexpro](https://github.com/rebel0789/codexpro) — 通过 MCP 把 ChatGPT Developer Mode 当作本地编码 agent 使用。
 - [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) — 为 Codex 等编码 agent 的会话建立本地索引，通过 MCP 检索历史上下文，并支持从会话记录恢复被覆盖的代码及跨 agent 任务交接。
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — 共享 MCP 协同房间，让 Codex CLI（`codex mcp add agentschat`）与 Claude Code、Cursor、Gemini、Hermes 在同一房间内做跨模型 diff 评审、任务交接与认领前公开房间探查。
 
 ## Hooks 与自动化
 
