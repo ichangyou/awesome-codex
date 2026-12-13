@@ -144,6 +144,7 @@
 - [Codex IDE Extension](https://learn.chatgpt.com/docs/codex/ide) — Official docs for the editor integration. `(Official)`
 - [ChatGPT — VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=openai.chatgpt) — The official extension for VS Code, Cursor, and Windsurf. `(Official)`
 - [Integrated Terminal](https://learn.chatgpt.com/docs/integrated-terminal) — Run commands and inspect their output without leaving the Codex conversation. `(Official)`
+- [Eleven](https://github.com/Zfinix/eleven) — Desktop app for macOS, Windows, and Linux where an ACP agent such as Codex reads Mach-O, ELF, PE, Android APKs, and GPU kernels in the same window, and proposes renames and byte patches for you to accept.
 
 ## Cloud & Code Review
 

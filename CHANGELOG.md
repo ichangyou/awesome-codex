@@ -11,11 +11,14 @@ Format: additions grouped by section, then removals/fixes, then one line on what
 ### Added
 
 - **Multi-Agent & Orchestration** — Antumi, a desktop workbench that runs an already signed-in Codex CLI in its own Git worktree per task, and delegates to another agent or switches accounts when quota runs out.
+- **IDE & Editor Integrations** — Eleven, a desktop app for macOS, Windows, and Linux where an ACP agent such as Codex reads Mach-O, ELF, PE, Android APKs, and GPU kernels in the same window, and proposes renames and byte patches for you to accept.
 
 ### Notes
 
 - Verified `https://github.com/flyhero/antumi` returns 200. Apache-2.0. Pushed 2026-12-07. The repo has a Codex adapter, account switching, and usage code under `packages/core/src/agents/codex/`. The English README lists Codex permission modes, plan approval, read-only delegation, scheduling, and account switching, and says each task starts in its own worktree.
 - The 2026-11-30 inbox screen still wanted a usage record. This entry was added on request. No Antumi session was run during this sync.
+- Verified `https://github.com/Zfinix/eleven` returns 200. Apache-2.0. Created 2026-10-13, pushed 2026-12-13. The README names Codex among ACP agents and says the app serves MCP tools so the agent can open functions, rename, and propose patches. Native code is read through REA, already listed under MCP Servers, or through Rizin. The macOS installer requires Apple Silicon and macOS 14 or later; Windows x64 and Linux x64 builds also exist.
+- Added on request from the inbox one-liner. No Eleven session was run during this sync.
 
 ## 2026-W49 (2026-11-30)
 

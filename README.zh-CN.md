@@ -144,6 +144,7 @@
 - [Codex IDE 扩展](https://learn.chatgpt.com/docs/codex/ide) — 编辑器集成官方文档。 `(Official)`
 - [ChatGPT — VS Code 插件市场](https://marketplace.visualstudio.com/items?itemName=openai.chatgpt) — VS Code / Cursor / Windsurf 通用的官方扩展。 `(Official)`
 - [集成终端](https://learn.chatgpt.com/docs/integrated-terminal) — 无需离开 Codex 对话即可运行命令并查看输出。 `(Official)`
+- [Eleven](https://github.com/Zfinix/eleven) — 支持 macOS、Windows 和 Linux 的桌面应用。Codex 等 ACP agent 在同一窗口阅读 Mach-O、ELF、PE、Android APK 和 GPU kernel，并提出重命名和字节补丁，由你接受或拒绝。
 
 ## 云端与代码评审
 
