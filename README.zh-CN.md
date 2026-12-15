@@ -124,6 +124,7 @@
 - [PleasePrompto/notebooklm-mcp](https://github.com/PleasePrompto/notebooklm-mcp) — 让 Codex 通过 NotebookLM 查文档。
 - [rebel0789/codexpro](https://github.com/rebel0789/codexpro) — 通过 MCP 把 ChatGPT Developer Mode 当作本地编码 agent 使用。
 - [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) — 为 Codex 等编码 agent 的会话建立本地索引，通过 MCP 检索历史上下文，并支持从会话记录恢复被覆盖的代码及跨 agent 任务交接。
+- [Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp) — 通过免鉴权 Streamable HTTP MCP 为 Codex 接入 37 个无状态临床计算器（WHO 亚太 BMI/TDEE、CKD-EPI 2021 eGFR、FIB-4、AHA PREVENT）、8 语言医学检索索引与 5 个 `SKILL.md` 技能，仅供科普参考、非诊断用途。
 
 ## Hooks 与自动化
 
