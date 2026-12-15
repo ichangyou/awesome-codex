@@ -124,6 +124,7 @@
 - [PleasePrompto/notebooklm-mcp](https://github.com/PleasePrompto/notebooklm-mcp) — 让 Codex 通过 NotebookLM 查文档。
 - [rebel0789/codexpro](https://github.com/rebel0789/codexpro) — 通过 MCP 把 ChatGPT Developer Mode 当作本地编码 agent 使用。
 - [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) — 为 Codex 等编码 agent 的会话建立本地索引，通过 MCP 检索历史上下文，并支持从会话记录恢复被覆盖的代码及跨 agent 任务交接。
+- [AutoCat MCP](https://github.com/ij8055563-wq/Autocat-mec) — 只读的 Solana 代币风险数据 MCP：RugCheck 评分、mint 与 freeze 权限、最大持仓、价格与流动性，无需钱包或 API key。
 
 ## Hooks 与自动化
 

@@ -124,6 +124,7 @@
 - [PleasePrompto/notebooklm-mcp](https://github.com/PleasePrompto/notebooklm-mcp) — Lets Codex research documentation through NotebookLM.
 - [rebel0789/codexpro](https://github.com/rebel0789/codexpro) — Uses ChatGPT Developer Mode as a local coding agent for your repo over MCP.
 - [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) — Builds a local index of Codex and other coding agents’ sessions for history search over MCP, recovery of overwritten code from session records, and cross-agent task handoffs.
+- [AutoCat MCP](https://github.com/ij8055563-wq/Autocat-mec) — Read-only Solana token risk data over MCP: RugCheck score, mint and freeze authority, top holder, price and liquidity, with no wallet or API key.
 
 ## Hooks & Automation
 
