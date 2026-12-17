@@ -124,6 +124,7 @@
 - [PleasePrompto/notebooklm-mcp](https://github.com/PleasePrompto/notebooklm-mcp) — 让 Codex 通过 NotebookLM 查文档。
 - [rebel0789/codexpro](https://github.com/rebel0789/codexpro) — 通过 MCP 把 ChatGPT Developer Mode 当作本地编码 agent 使用。
 - [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) — 为 Codex 等编码 agent 的会话建立本地索引，通过 MCP 检索历史上下文，并支持从会话记录恢复被覆盖的代码及跨 agent 任务交接。
+- [ClickHouse/loom](https://github.com/ClickHouse/loom) — 自托管的记忆服务器，带有 Codex 插件（`codex plugin add loom@loom`），通过钩子记录会话，并把经验与其描述的代码关联起来；代码变更时，相关经验会被标记出来。
 
 ## Hooks 与自动化
 
