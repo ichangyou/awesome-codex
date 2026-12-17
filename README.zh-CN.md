@@ -89,6 +89,7 @@
 - [BaoCut Design Skills](https://github.com/JimLiu/baocut) — 通过 BaoCut 为 Codex 提供中文设计与设计系统工作流，用于可编辑的界面原型、画板和可复用的品牌 tokens。 `(Chinese)`
 - [microsoft/skills](https://github.com/microsoft/skills) — 微软给自家 SDK 提供的 Skills、MCP 服务器与 AGENTS.md。
 - [浏览器插件一站式上线](https://github.com/xiehuan123/browser-extension-launch) — 指导 Codex 完成 Chrome 插件开发、受控浏览器验收、发布打包与商店提交材料准备。 `(Chinese)`
+- [magichourhq/skills](https://github.com/magichourhq/skills) — 采用 MIT 许可证的 Codex Skills 与插件，通过 Magic Hour 的 MCP 服务器或 API 进行 AI 视频、图像、音频生成与媒体质量检查。 `(Paid)`
 
 ## Plugins
 
