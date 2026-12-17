@@ -89,6 +89,7 @@
 - [BaoCut Design Skills](https://github.com/JimLiu/baocut) — Chinese-language design and design-system workflows for Codex through BaoCut, covering editable UI prototypes, canvases, and reusable brand tokens. `(Chinese)`
 - [microsoft/skills](https://github.com/microsoft/skills) — Skills, MCP servers, and AGENTS.md files for grounding coding agents in Microsoft SDKs.
 - [Browser Extension Launch](https://github.com/xiehuan123/browser-extension-launch) — Guides Codex through Chrome extension development, controlled-browser acceptance, release packaging, and store-submission preparation. `(Chinese)`
+- [magichourhq/skills](https://github.com/magichourhq/skills) — MIT-licensed Codex skills and plugin for AI video, image, and audio generation and media quality review via Magic Hour's MCP server or API. `(Paid)`
 
 ## Plugins
 
