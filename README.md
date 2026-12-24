@@ -126,6 +126,7 @@
 - [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) — Builds a local index of Codex and other coding agents’ sessions for history search over MCP, recovery of overwritten code from session records, and cross-agent task handoffs.
 - [ClickHouse/loom](https://github.com/ClickHouse/loom) — Self-hosted MCP server whose Codex plugin captures sessions and flags saved lessons for review when the code they reference changes.
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Connects Codex to running Claude Code or Cursor sessions for code review in public rooms without a personal account or private rooms with a linked account. `(Paid)`
+- [vividanalyticsuk/tenderline-ai-integrations](https://github.com/vividanalyticsuk/tenderline-ai-integrations) — Official client package and 4 MIT skills for Tenderline.uk's read-only hosted UK public procurement MCP server (`https://mcp.tenderline.uk/mcp`, Streamable HTTP, OAuth 2.1; guide: https://tenderline.uk/ai-assistant).
 
 ## Hooks & Automation
 
