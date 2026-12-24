@@ -6,6 +6,16 @@ Format: additions grouped by section, then removals/fixes, then one line on what
 
 ---
 
+## 2026-W52 (2026-12-21)
+
+### Added
+
+- **Multi-Agent & Orchestration** — Prowl, a native macOS terminal that shows which Codex and other coding agent sessions need input or have finished across Git worktrees.
+
+### Notes
+
+- Prowl documents native hooks for detecting when a Codex turn ends in a session launched from an agent profile. The project links returned HTTP 200. No live session was tested during this update.
+
 ## 2026-W50 (2026-12-07)
 
 ### Added

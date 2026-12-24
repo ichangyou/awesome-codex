@@ -163,6 +163,7 @@
 - [wshobson/agents](https://github.com/wshobson/agents) — Multi-harness agentic plugin marketplace covering Codex CLI, Claude Code, Cursor, and more.
 - [AgentWrapper/agent-orchestrator](https://github.com/AgentWrapper/agent-orchestrator) — Agent IDE for managing fleets of coding agents.
 - [Antumi](https://github.com/flyhero/antumi) — Desktop workbench that runs the Codex CLI you already signed in to, gives each task its own Git worktree, and can delegate to another agent or switch accounts when quota runs out.
+- [Prowl](https://github.com/onevcat/Prowl) — Native macOS terminal that runs Codex and other coding agents in parallel across Git worktrees and highlights sessions waiting for input or ready for review.
 - [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) — Opinionated harness (`omo` / `lazycodex`) built for long, complex agent runs.
 - [ruvnet/ruflo](https://github.com/ruvnet/ruflo) — Meta-harness for coordinating multi-agent swarms.
 - [YYLO](https://github.com/yylo-dev/yylo) — Command-line orchestrator for coding agents: each task runs in a dedicated Git worktree with typed validation and a risk-based merge queue, and Codex is one of its built-in subagent runtimes.
