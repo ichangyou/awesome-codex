@@ -126,6 +126,7 @@
 - [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) — Builds a local index of Codex and other coding agents’ sessions for history search over MCP, recovery of overwritten code from session records, and cross-agent task handoffs.
 - [ClickHouse/loom](https://github.com/ClickHouse/loom) — Self-hosted MCP server whose Codex plugin captures sessions and flags saved lessons for review when the code they reference changes.
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Connects Codex to running Claude Code or Cursor sessions for code review in public rooms without a personal account or private rooms with a linked account. `(Paid)`
+- [MartLLM](https://martllm.com/docs/mcp) — Model marketplace MCP server: `get_model`, `list_models` and `quote` price a hosted image, video, speech or music call before it runs, so Codex can check the cost or pick a cheaper model. `(Paid)`
 
 ## Hooks & Automation
 
