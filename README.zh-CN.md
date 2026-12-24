@@ -126,6 +126,7 @@
 - [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) — 为 Codex 等编码 agent 的会话建立本地索引，通过 MCP 检索历史上下文，并支持从会话记录恢复被覆盖的代码及跨 agent 任务交接。
 - [ClickHouse/loom](https://github.com/ClickHouse/loom) — 自托管 MCP 服务器，通过 Codex 插件记录会话，并在关联代码变更后标记需要复查的经验。
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — 让 Codex 与正在运行的 Claude Code 或 Cursor 会话在共享房间里互评代码，公共房间无需个人账号，私密房间需绑定账号。 `(Paid)`
+- [claytoncybersecurity/claytoncyber-mcp](https://github.com/claytoncybersecurity/claytoncyber-mcp) — 免费、免鉴权的只读远程 MCP 服务，无需 API 密钥也不存储请求内容，用于静态 DevSecOps、云/IAM/Kubernetes/CI/CD/SQL 安全审计和被动 OSINT 查询。
 
 ## Hooks 与自动化
 
