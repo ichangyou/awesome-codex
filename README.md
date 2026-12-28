@@ -89,6 +89,7 @@
 - [BaoCut Design Skills](https://github.com/JimLiu/baocut) — Chinese-language design and design-system workflows for Codex through BaoCut, covering editable UI prototypes, canvases, and reusable brand tokens. `(Chinese)`
 - [microsoft/skills](https://github.com/microsoft/skills) — Skills, MCP servers, and AGENTS.md files for grounding coding agents in Microsoft SDKs.
 - [Browser Extension Launch](https://github.com/xiehuan123/browser-extension-launch) — Guides Codex through Chrome extension development, controlled-browser acceptance, release packaging, and store-submission preparation. `(Chinese)`
+- [DESIGN:OS](https://github.com/jangtrinh/design-os) — Design CLI and agent skills for Codex, Claude Code and Antigravity that turn a plain-language UI description into web, .fig and SwiftUI output checked by deterministic taste gates.
 
 ## Plugins
 
