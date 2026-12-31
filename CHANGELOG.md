@@ -16,6 +16,12 @@ Format: additions grouped by section, then removals/fixes, then one line on what
 
 - Prowl documents native hooks for detecting when a Codex turn ends in a session launched from an agent profile. The project links returned HTTP 200. No live session was tested during this update.
 
+## 2026-W53 (unreleased)
+
+### Added
+
+- **MCP Servers** — MartLLM, a model marketplace MCP server whose `quote` tool prices a hosted image, video, speech or music call before it runs.
+
 ## 2026-W50 (2026-12-07)
 
 ### Added
