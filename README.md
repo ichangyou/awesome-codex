@@ -61,6 +61,7 @@
 - [codex/docs/agents_md.md](https://github.com/openai/codex/blob/main/docs/agents_md.md) — The in-repo version of the docs, usually ahead of the website. `(Official)`
 - [Ischca/awesome-agents-md](https://github.com/Ischca/awesome-agents-md) — Collection of real-world AGENTS.md files and templates.
 - [ciembor/agent-rules-books](https://github.com/ciembor/agent-rules-books) — AGENTS.md rulesets derived from Clean Code and similar books.
+- [CLAUDE.md vs AGENTS.md: which file each agent reads](https://orbi.build/blog/claude-md-vs-agents-md/) — Tested table of which agent reads CLAUDE.md vs AGENTS.md, including Codex's layered discovery and Claude Code's fallback to AGENTS.md since v2.1.277.
 
 ## Configuration
 

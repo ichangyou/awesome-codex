@@ -61,6 +61,7 @@
 - [codex/docs/agents_md.md](https://github.com/openai/codex/blob/main/docs/agents_md.md) — 仓库内版本，通常比官网更新更快。 `(Official)`
 - [Ischca/awesome-agents-md](https://github.com/Ischca/awesome-agents-md) — 真实项目的 AGENTS.md 与模板合集。
 - [ciembor/agent-rules-books](https://github.com/ciembor/agent-rules-books) — 从《Clean Code》等书提炼的 AGENTS.md 规则集。
+- [CLAUDE.md vs AGENTS.md：各 agent 读哪个文件](https://orbi.build/blog/claude-md-vs-agents-md/) — 实测对比各 agent 读取 CLAUDE.md 与 AGENTS.md 的顺序，含 Codex 的分层发现与 Claude Code v2.1.277 起对 AGENTS.md 的回退行为。
 
 ## 配置
 
