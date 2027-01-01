@@ -129,6 +129,7 @@
 - [ClickHouse/loom](https://github.com/ClickHouse/loom) — Self-hosted MCP server whose Codex plugin captures sessions and flags saved lessons for review when the code they reference changes.
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Connects Codex to running Claude Code or Cursor sessions for code review in public rooms without a personal account or private rooms with a linked account. `(Paid)`
 - [MartLLM](https://martllm.com/docs/mcp) — Lets Codex compare models and use `quote` to estimate the cost of an image, video, speech or music request without an account before paying for generation. `(Paid)`
+- [Shelf Travel](https://tripshelf.pages.dev/connect/) — Hosted, read-only MCP server for day-by-day trip plans in Korea and 21 other countries, with cost estimates, duty-free rules and booking links.
 
 ## Hooks & Automation
 
