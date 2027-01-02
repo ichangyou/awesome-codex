@@ -129,6 +129,7 @@
 - [ClickHouse/loom](https://github.com/ClickHouse/loom) — 自托管 MCP 服务器，通过 Codex 插件记录会话，并在关联代码变更后标记需要复查的经验。
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — 让 Codex 与正在运行的 Claude Code 或 Cursor 会话在共享房间里互评代码，公共房间无需个人账号，私密房间需绑定账号。 `(Paid)`
 - [MartLLM](https://martllm.com/docs/mcp) — 让 Codex 无需注册即可比较模型，并在付费生成前用 `quote` 估算图片、视频、语音或音乐请求的费用。 `(Paid)`
+- [motsell/vps-catalog-mcp](https://github.com/motsell/vps-catalog-mcp) — 本地 Go stdio MCP 服务器，通过 `find_vps_plans` 按资源配置与 1/3/6/12 个月租期筛选 `motsell.com/catalog.json` 中的欧洲 KVM NVMe VPS 方案及美元总价，无需 API 密钥或账号。
 
 ## Hooks 与自动化
 
